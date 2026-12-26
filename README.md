@@ -2,9 +2,7 @@
 
 This light theme pairs the Tokyo Night Day palette with four Pristine wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Shonan, Skytree, Koinobori, Engawa](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Shonan, Skytree, Koinobori, Engawa](screenshots/gallery.webp)
 
 ## Install
 
